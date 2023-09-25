@@ -17,3 +17,4 @@ Welcome to the codum_project wiki! Here we will outline minutes of each meeting.
 1. Review datasets for directions (suggestions include tweets, film reviews, covid panic levels)
    - Kaggle datasets or challenges
    - paperswithcode.com for standardised datasets
+2. DS to create repo on github and add Sridhar and Gilles as contributors
